@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qleaf Green Corner | Privacy Policy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fafef5;
+      color: #1a3b2f;
+      line-height: 1.5;
+    }
+
+    h1, h2, h3, h4, .logo, .nav-links a {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    /* Header */
+    header {
+      background: #ffffffdd;
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+      border-bottom: 1px solid #cde2cd;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 0;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: 600;
+      color: #1f543e;
+      letter-spacing: -0.3px;
+    }
+    .logo span {
+      color: #6b8c5c;
+      font-style: italic;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #1f3b30;
+      font-weight: 500;
+      transition: 0.2s;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: #4c7a3a;
+      border-bottom: 2px solid #6a9c4b;
+    }
+
+    /* Page Header */
+    .page-header {
+      background: linear-gradient(120deg, #e0f0d8 0%, #c8e0bc 100%);
+      padding: 60px 0 48px;
+      text-align: center;
+      border-radius: 0 0 40px 40px;
+      margin-bottom: 48px;
+    }
+    .page-header h1 {
+      font-size: 48px;
+      color: #1a4d38;
+      margin-bottom: 16px;
+    }
+    .page-header p {
+      font-size: 18px;
+      color: #2a5a42;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    /* Legal content */
+    .legal-content {
+      background: white;
+      border-radius: 40px;
+      padding: 48px 56px;
+      margin: 0 0 64px 0;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.04);
+      border: 1px solid #e2efdd;
+    }
+    .legal-content h2 {
+      font-size: 28px;
+      margin: 32px 0 16px 0;
+      color: #1f543e;
+      font-weight: 600;
+    }
+    .legal-content h2:first-of-type {
+      margin-top: 0;
+    }
+    .legal-content h3 {
+      font-size: 22px;
+      margin: 24px 0 12px 0;
+      color: #2c6e46;
+    }
+    .legal-content p {
+      margin-bottom: 16px;
+      font-size: 16px;
+      color: #2c4437;
+    }
+    .legal-content ul, .legal-content ol {
+      margin: 16px 0 16px 28px;
+      color: #2c4437;
+    }
+    .legal-content li {
+      margin-bottom: 8px;
+    }
+    .legal-content a {
+      color: #3f7849;
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px dotted #bdd8ae;
+    }
+    .legal-content a:hover {
+      color: #1f5530;
+      border-bottom: 1px solid #3f7849;
+    }
+    .highlight-box {
+      background: #f2f9ef;
+      border-left: 5px solid #5b8c50;
+      padding: 20px 28px;
+      border-radius: 24px;
+      margin: 28px 0;
+    }
+    .last-updated {
+      font-size: 14px;
+      color: #6f8f73;
+      border-top: 1px solid #deecda;
+      margin-top: 40px;
+      padding-top: 24px;
+      text-align: right;
+      font-style: italic;
+    }
+
+    /* Footer */
+    footer {
+      background: #1d3528;
+      color: #d9e6cf;
+      padding: 56px 0 32px;
+      margin-top: 40px;
+    }
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 48px;
+      margin-bottom: 48px;
+    }
+    .footer-info h3 {
+      font-size: 26px;
+      margin-bottom: 12px;
+      color: #f3ffe6;
+    }
+    .footer-info p {
+      margin: 8px 0;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .footer-links {
+      display: flex;
+      gap: 60px;
+      flex-wrap: wrap;
+    }
+    .footer-links ul {
+      list-style: none;
+    }
+    .footer-links li {
+      margin-bottom: 10px;
+    }
+    .footer-links a {
+      color: #cbe5be;
+      text-decoration: none;
+    }
+    .copyright {
+      text-align: center;
+      padding-top: 32px;
+      border-top: 1px solid #385e48;
+      font-size: 14px;
+    }
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        gap: 16px;
+      }
+      .legal-content {
+        padding: 28px 24px;
+      }
+      .page-header h1 {
+        font-size: 36px;
+      }
+      .container {
+        padding: 0 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="navbar">
+      <div class="logo">Qleaf <span>Green Corner</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="terms.html">Terms Of Privacy</a></li>
+        <li><a href="privacy.html" class="active">Privacy Policy</a></li>
+        <li><a href="cookies.html">Cookies Policy</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="page-header">
+    <div class="container">
+      <h1>Privacy Policy</h1>
+      <p>Your personal data is rooted in trust. Learn how Qleaf Green Corner nurtures your privacy with transparency, security, and respect 🌿</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="legal-content">
+      <h2>1. Our Commitment to Privacy</h2>
+      <p>At Qleaf Green Corner (“we,” “us,” “our”), we believe that protecting your personal information is as essential as nurturing a seedling. This Privacy Policy explains how we collect, use, disclose, and safeguard your data when you visit our website, purchase our eco-friendly products, subscribe to our gardening newsletter, register for workshops, or interact with our community forums. By using our services, you entrust us with your information — we take that responsibility seriously.</p>
+      <div class="highlight-box">
+        <i class="fas fa-hand-holding-heart" style="margin-right: 12px; color:#487a38;"></i> <strong>Our promise:</strong> We never sell your personal data to third parties. Any sharing is solely to deliver our services or as required by law.
+      </div>
+
+      <h2>2. Information We Collect</h2>
+      <p>To cultivate a seamless and enriching experience, we may collect the following categories of personal data:</p>
+      <ul>
+        <li><strong>Identity & Contact Data:</strong> Full name, email address, billing/shipping address, phone number, and date of birth (for loyalty programs).</li>
+        <li><strong>Order & Transaction Data:</strong> Details about products purchased, workshop registrations, digital downloads, payment method (we do not store full payment card details; they are processed via PCI-DSS compliant partners).</li>
+        <li><strong>Account & Profile Data:</strong> Username, password (encrypted), community posts, saved gardening zones, favorite plants, and communication preferences.</li>
+        <li><strong>Technical Data:</strong> IP address, browser type, device identifiers, operating system, and browsing actions via cookies (see our <a href="cookies.html">Cookies Policy</a>).</li>
+        <li><strong>Usage & Interaction Data:</strong> Pages visited, time spent, clicks, referral sources, and survey responses.</li>
+        <li><strong>User-Generated Content:</strong> Photos, testimonials, forum comments, or gardening stories you voluntarily share.</li>
+      </ul>
+
+      <h2>3. How We Use Your Information</h2>
+      <p>We use your data only for legitimate purposes that enhance your gardening journey:</p>
+      <ul>
+        <li>To fulfill orders, process payments, and deliver products (including live plants and digital goods).</li>
+        <li>To send essential service communications (order confirmations, shipping updates, workshop reminders).</li>
+        <li>To personalize your experience — offering plant care tips based on your climate zone or past purchases.</li>
+        <li>To improve our website, product selection, and customer support.</li>
+        <li>To manage contests, promotions, loyalty rewards, and with your consent, marketing newsletters (you can opt out anytime).</li>
+        <li>To protect against fraud, unauthorized transactions, and ensure compliance with legal obligations.</li>
+      </ul>
+      <p>Where required by law, we will obtain your explicit consent before sending direct marketing communications or processing sensitive data.</p>
+
+      <h2>4. Legal Basis for Processing (GDPR & CCPA Compliance)</h2>
+      <p>If you are located in the European Economic Area or California, certain rights apply. We process personal data based on: (a) performance of a contract (e.g., fulfilling your order); (b) your consent (e.g., marketing emails); (c) compliance with legal obligations; (d) legitimate interests (improving our services, preventing fraud). California residents have the right to know what personal information is collected, request deletion, and opt-out of “sales” (we do not sell your data). To exercise your rights, contact us at privacy@qleafgreencorner.com.</p>
+
+      <h2>5. Sharing & Disclosure of Information</h2>
+      <p>We never sell or rent your personal information. Limited sharing occurs only with trusted partners who assist us in operating our business, subject to strict confidentiality agreements:</p>
+      <ul>
+        <li><strong>Service Providers:</strong> Payment processors (Stripe, PayPal), shipping carriers (USPS, UPS), email marketing platform (Mailchimp), and IT support.</li>
+        <li><strong>Workshop Partners:</strong> When you register for a collaborative event, necessary details are shared with the co-host (only name and contact, unless otherwise stated).</li>
+        <li><strong>Legal & Safety:</strong> If required by law, court order, or to protect the rights, property, or safety of Qleaf Green Corner, our customers, or others.</li>
+        <li><strong>Business Transitions:</strong> In the event of a merger, acquisition, or asset sale, your data may be transferred with notice and continued protection under this policy.</li>
+      </ul>
+
+      <h2>6. Data Security & Retention</h2>
+      <p>We implement administrative, technical, and physical safeguards — including SSL encryption, firewalls, and restricted access — to protect your data. While no internet transmission is 100% secure, we strive to maintain industry standards. We retain personal information only as long as necessary to fulfill the purposes outlined in this policy, or as required by law (e.g., tax records for 7 years). After that, data is securely anonymized or deleted.</p>
+
+      <h2>7. Your Privacy Rights & Choices</h2>
+      <p>Depending on your location, you may have the following rights regarding your personal data:</p>
+      <ul>
+        <li><strong>Access & Portability:</strong> Request a copy of the personal data we hold about you.</li>
+        <li><strong>Correction:</strong> Update or correct inaccurate information.</li>
+        <li><strong>Deletion:</strong> Request deletion of your data, subject to legal exceptions (e.g., unresolved transactions).</li>
+        <li><strong>Opt-out of Marketing:</strong> Click “unsubscribe” in any promotional email or adjust account preferences.</li>
+        <li><strong>Withdraw Consent:</strong> Where processing is based on consent, you may withdraw it anytime.</li>
+      </ul>
+      <p>To submit a request, email us at privacy@qleafgreencorner.com. We will verify your identity and respond within 30 days (or as required by law). You will never be discriminated against for exercising your privacy rights.</p>
+      
+      <div class="highlight-box">
+        <i class="fas fa-user-shield" style="margin-right: 12px; color:#487a38;"></i> <strong>Children’s Privacy:</strong> Our website is not directed to individuals under 13. We do not knowingly collect personal information from children. If you believe a child has provided data, please contact us to delete it.
+      </div>
+
+      <h2>8. Cookies & Tracking Technologies</h2>
+      <p>We use cookies, web beacons, and similar technologies to enhance functionality, analyze trends, and deliver personalized content. For detailed information about the types of cookies we use (essential, analytics, preference, and marketing) and how to manage your preferences, please refer to our separate <a href="cookies.html">Cookies Policy</a>. You may adjust your browser settings to refuse cookies, but some website features may be affected.</p>
+
+      <h2>9. Third-Party Links & Integrations</h2>
+      <p>Our website may contain links to external sites (e.g., gardening tools, partner blogs). We are not responsible for the privacy practices or content of such third parties. We encourage you to read their privacy policies before providing any personal information. Our integrations with social media platforms (like Instagram or Pinterest) are governed by their respective privacy policies.</p>
+
+      <h2>10. International Data Transfers</h2>
+      <p>Qleaf Green Corner is based in the United States. If you access our services from outside the US, your information may be transferred to, stored, and processed in the US where our servers and central database operate. We take steps to ensure adequate protection (e.g., Standard Contractual Clauses) in accordance with applicable data protection laws.</p>
+
+      <h2>11. Changes to This Privacy Policy</h2>
+      <p>We may update this Privacy Policy periodically to reflect changes in our practices or legal requirements. The “Last Updated” date at the bottom of this page indicates when the policy was revised. We encourage you to review this page regularly. Material changes will be notified via email or a prominent notice on our website before they take effect.</p>
+
+      <h2>12. Contact Us & Data Protection Officer</h2>
+      <p>If you have any questions, concerns, or wish to exercise your privacy rights, please reach out to our dedicated team:</p>
+      <p><strong>Qleaf Green Corner — Privacy Office</strong><br>
+      1420 Greenway Blvd, Suite 3, Austin, TX 78704, USA<br>
+      Email: <a href="mailto:privacy@qleafgreencorner.com">privacy@qleafgreencorner.com</a><br>
+      Phone: +1 (512) 555-8823 (ext. 702)</p>
+      <p>For matters under the GDPR, you may also contact our EU representative at gdpr@qleafgreencorner.com. You have the right to lodge a complaint with your local supervisory authority if you believe we have mishandled your data.</p>
+
+      <div class="highlight-box">
+        <i class="fas fa-seedling" style="margin-right: 12px; color:#487a38;"></i> <strong>Grow with peace of mind:</strong> Your privacy matters as much as the gardens we help you cultivate. We are committed to earning your trust every day.
+      </div>
+
+      <div class="last-updated">
+        <i class="far fa-calendar-alt"></i> Last Updated: March 30, 2026 | Version 2.1 — Privacy policy aligns with latest CCPA & GDPR guidelines.
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-info">
+        <h3>Qleaf Green Corner</h3>
+        <p><i class="fas fa-map-marker-alt"></i> 1420 Greenway Blvd, Suite 3, Austin, TX 78704</p>
+        <p><i class="fas fa-phone-alt"></i> +1 (512) 555-8823</p>
+        <p><i class="fas fa-envelope"></i> hello@qleafgreencorner.com</p>
+        <p><i class="fas fa-clock"></i> Mon–Sat: 9am – 6pm | Sun: 10am – 4pm</p>
+      </div>
+      <div class="footer-links">
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Workshops</a></li>
+          <li><a href="#">Plant Library</a></li>
+          <li><a href="#">Sustainability</a></li>
+        </ul>
+        <ul>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Gift Cards</a></li>
+          <li><a href="#">Volunteer</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2025 Qleaf Green Corner — Growing a greener tomorrow, one leaf at a time. 🌿
+    </div>
+  </div>
+</footer>
+</body>
+</html>

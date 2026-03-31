@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qleaf Green Corner | Get in Touch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fafef5;
+      color: #1a3b2f;
+      line-height: 1.5;
+    }
+
+    h1, h2, h3, h4, .logo, .nav-links a {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    /* Header */
+    header {
+      background: #ffffffdd;
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+      border-bottom: 1px solid #cde2cd;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 0;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: 600;
+      color: #1f543e;
+      letter-spacing: -0.3px;
+    }
+    .logo span {
+      color: #6b8c5c;
+      font-style: italic;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #1f3b30;
+      font-weight: 500;
+      transition: 0.2s;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: #4c7a3a;
+      border-bottom: 2px solid #6a9c4b;
+    }
+
+    /* Page Header */
+    .page-header {
+      background: linear-gradient(120deg, #e1f0d8 0%, #c8e0bc 100%);
+      padding: 64px 0 48px;
+      text-align: center;
+      border-radius: 0 0 40px 40px;
+      margin-bottom: 32px;
+    }
+    .page-header h1 {
+      font-size: 48px;
+      color: #1a4d38;
+      margin-bottom: 16px;
+    }
+    .page-header p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: 0 auto;
+      color: #2e5a45;
+    }
+
+    /* Contact Grid */
+    .contact-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 48px;
+      margin: 60px 0 80px;
+    }
+    .contact-info {
+      flex: 1;
+      background: white;
+      border-radius: 32px;
+      padding: 36px 32px;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.05);
+      border: 1px solid #e0efdf;
+    }
+    .contact-form {
+      flex: 1.2;
+      background: white;
+      border-radius: 32px;
+      padding: 36px 32px;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.05);
+      border: 1px solid #e0efdf;
+    }
+
+    .info-title {
+      font-size: 28px;
+      margin-bottom: 24px;
+      color: #1f543e;
+    }
+    .info-detail {
+      margin-bottom: 32px;
+    }
+    .info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+    .info-item i {
+      font-size: 24px;
+      color: #4c7a3a;
+      width: 32px;
+      margin-top: 4px;
+    }
+    .info-item h4 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      font-family: 'Inter', sans-serif;
+    }
+    .info-item p, .info-item a {
+      color: #446b51;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+    .info-item a:hover {
+      color: #2b6e3c;
+    }
+    .social-links {
+      margin-top: 32px;
+      display: flex;
+      gap: 20px;
+    }
+    .social-links a {
+      background: #eef4ea;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #2b6e3c;
+      font-size: 22px;
+      transition: 0.2s;
+    }
+    .social-links a:hover {
+      background: #2b6e3c;
+      color: white;
+      transform: translateY(-3px);
+    }
+
+    /* Form Styles */
+    .form-group {
+      margin-bottom: 24px;
+    }
+    label {
+      display: block;
+      font-weight: 500;
+      margin-bottom: 8px;
+      color: #1f3b30;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 14px 18px;
+      border: 1px solid #cde0cd;
+      border-radius: 28px;
+      font-family: 'Inter', sans-serif;
+      font-size: 16px;
+      background: #fefef9;
+      transition: 0.2s;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: #6a9c4b;
+      box-shadow: 0 0 0 3px rgba(106,156,75,0.2);
+    }
+    textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+    .btn-submit {
+      background: #2b6e3c;
+      color: white;
+      border: none;
+      padding: 14px 32px;
+      border-radius: 40px;
+      font-weight: 600;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.2s;
+      width: 100%;
+    }
+    .btn-submit:hover {
+      background: #1f5530;
+      transform: translateY(-2px);
+    }
+    .success-message {
+      background: #d9f0d3;
+      padding: 14px 20px;
+      border-radius: 60px;
+      color: #1f543e;
+      margin-bottom: 24px;
+      text-align: center;
+      font-weight: 500;
+      display: none;
+    }
+
+    /* Map Section */
+    .map-section {
+      margin: 40px 0 60px;
+      border-radius: 40px;
+      overflow: hidden;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+    }
+    .map-section iframe {
+      width: 100%;
+      height: 380px;
+      border: 0;
+      display: block;
+    }
+
+    /* FAQ Section */
+    .faq-section {
+      background: #f1f8ef;
+      border-radius: 48px;
+      padding: 56px 40px;
+      margin: 40px 0 60px;
+    }
+    .faq-title {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 40px;
+      color: #1a4d2e;
+    }
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 32px;
+    }
+    .faq-item h4 {
+      font-size: 20px;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+    .faq-item p {
+      color: #446b51;
+    }
+
+    /* Footer */
+    footer {
+      background: #1d3528;
+      color: #d9e6cf;
+      padding: 56px 0 32px;
+      margin-top: 40px;
+    }
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 48px;
+      margin-bottom: 48px;
+    }
+    .footer-info h3 {
+      font-size: 26px;
+      margin-bottom: 12px;
+      color: #f3ffe6;
+    }
+    .footer-info p {
+      margin: 8px 0;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .footer-links {
+      display: flex;
+      gap: 60px;
+      flex-wrap: wrap;
+    }
+    .footer-links ul {
+      list-style: none;
+    }
+    .footer-links li {
+      margin-bottom: 10px;
+    }
+    .footer-links a {
+      color: #cbe5be;
+      text-decoration: none;
+    }
+    .copyright {
+      text-align: center;
+      padding-top: 32px;
+      border-top: 1px solid #385e48;
+      font-size: 14px;
+    }
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        gap: 16px;
+      }
+      .container {
+        padding: 0 20px;
+      }
+      .contact-grid {
+        flex-direction: column;
+      }
+      .page-header h1 {
+        font-size: 36px;
+      }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="navbar">
+      <div class="logo">Qleaf <span>Green Corner</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="terms.html">Terms Of Privacy</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="cookies.html">Cookies Policy</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Page Header -->
+  <div class="page-header">
+    <div class="container">
+      <h1>Let’s Cultivate Connection 🌿</h1>
+      <p>Have a gardening question, collaboration idea, or just want to say hello? Our team of green-thumb experts is here to help. Reach out today and let’s grow together.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- Contact main grid: info + form -->
+    <div class="contact-grid">
+      <!-- Left: Store & Contact Info -->
+      <div class="contact-info">
+        <h2 class="info-title">Visit Our Garden Hub</h2>
+        <div class="info-detail">
+          <div class="info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Qleaf Green Corner</h4>
+              <p>1420 Greenway Blvd, Suite 3, Austin, TX 78704</p>
+              <p>Located inside the EcoAtrium — free parking & bike racks</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-phone-alt"></i>
+            <div>
+              <h4>Call or Text</h4>
+              <p><a href="tel:+15125558823">+1 (512) 555-8823</a></p>
+              <p>Mon–Sat: 9am–6pm | Sun: 10am–4pm</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email Us</h4>
+              <p><a href="mailto:hello@qleafgreencorner.com">hello@qleafgreencorner.com</a></p>
+              <p>For workshops & bulk orders: <a href="mailto:community@qleafgreencorner.com">community@qleafgreencorner.com</a></p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-seedling"></i>
+            <div>
+              <h4>Plant Clinic Hours</h4>
+              <p>Bring your ailing plants every Wednesday 2pm–5pm — free diagnosis & care advice.</p>
+            </div>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- Right: Contact Form -->
+      <div class="contact-form">
+        <h2 class="info-title">Send Us a Message</h2>
+        <div id="formSuccessMessage" class="success-message">
+          <i class="fas fa-check-circle"></i> Thanks for reaching out! Our team will reply within 24–48 hours. Happy growing! 🌱
+        </div>
+        <form id="contactForm" action="#" method="post">
+          <div class="form-group">
+            <label for="name">Full name *</label>
+            <input type="text" id="name" name="name" required placeholder="e.g., Taylor Green">
+          </div>
+          <div class="form-group">
+            <label for="email">Email address *</label>
+            <input type="email" id="email" name="email" required placeholder="hello@example.com">
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject">
+              <option value="General inquiry">🌿 General inquiry</option>
+              <option value="Workshop registration">📚 Workshop registration</option>
+              <option value="Plant care help">🪴 Plant care help</option>
+              <option value="Collaboration">🤝 Collaboration / Partnership</option>
+              <option value="Feedback">💚 Feedback</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Your message *</label>
+            <textarea id="message" name="message" required placeholder="Tell us about your gardening dreams, questions, or how we can assist..."></textarea>
+          </div>
+          <button type="submit" class="btn-submit"><i class="fas fa-leaf"></i> Send Message</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Google Maps Embed (Green location vibe) -->
+    <div class="map-section">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3445.892252205162!2d-97.747241!3d30.26715!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8644b59b3f6e6b2f%3A0xa1c2e3b4f5d6e7c8!2sZilker%20Botanical%20Garden!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" 
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+
+    <!-- Frequently Asked Questions (unique content block) -->
+    <div class="faq-section">
+      <h2 class="faq-title">🌻 Frequently Asked Questions</h2>
+      <div class="faq-grid">
+        <div class="faq-item">
+          <h4>How fast do you reply to messages?</h4>
+          <p>We aim to respond within 24 hours on business days. For urgent plant emergencies, feel free to drop by our store during clinic hours.</p>
+        </div>
+        <div class="faq-item">
+          <h4>Do you offer virtual consultations?</h4>
+          <p>Absolutely! Schedule a 30-min video call with our horticulturists for personalized garden planning, pest diagnosis, or landscape design — $25 fee redeemable on any purchase.</p>
+        </div>
+        <div class="faq-item">
+          <h4>Can I volunteer or intern at Qleaf?</h4>
+          <p>Yes! We have seasonal programs for garden enthusiasts. Email community@qleafgreencorner.com with your availability and skills (social media, planting, workshops).</p>
+        </div>
+        <div class="faq-item">
+          <h4>Do you ship seeds & plants nationwide?</h4>
+          <p>We ship seeds and non-perishable gardening goods across the US. Live plants are available for local pickup or delivery within Austin metro.</p>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 40px;">
+        <a href="#" style="background: #2b6e3c; color: white; padding: 10px 28px; border-radius: 40px; text-decoration: none; font-weight: 500;">Explore Our Gardening Library →</a>
+      </div>
+    </div>
+
+    <!-- Extra unique content: invitation to workshops -->
+    <div style="background: #ffffff; border-radius: 40px; padding: 44px 32px; margin: 30px 0 60px; border: 1px solid #ddebe0;">
+      <div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between;">
+        <div style="flex: 2;">
+          <h3 style="font-size: 28px; margin-bottom: 16px;">🌱 Join our monthly "Seed & Soil" meetup</h3>
+          <p style="margin-bottom: 12px; font-size: 17px;">Every first Saturday of the month, we host a free community gathering at the garden hub: seed swaps, expert talks, and hands-on composting demos. Connect with local growers, taste heirloom tomatoes, and get your gardening questions answered live. No registration required — just bring your curiosity!</p>
+          <p><i class="fas fa-calendar-alt"></i> Next meetup: April 5th, 10am – 1pm | <i class="fas fa-tree"></i> 1420 Greenway Blvd</p>
+        </div>
+        <div style="flex: 1; text-align: center;">
+          <i class="fas fa-users" style="font-size: 72px; color: #6a9c4b; opacity: 0.7;"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-info">
+        <h3>Qleaf Green Corner</h3>
+        <p><i class="fas fa-map-marker-alt"></i> 1420 Greenway Blvd, Suite 3, Austin, TX 78704</p>
+        <p><i class="fas fa-phone-alt"></i> +1 (512) 555-8823</p>
+        <p><i class="fas fa-envelope"></i> hello@qleafgreencorner.com</p>
+        <p><i class="fas fa-clock"></i> Mon–Sat: 9am – 6pm | Sun: 10am – 4pm</p>
+      </div>
+      <div class="footer-links">
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Workshops</a></li>
+          <li><a href="#">Plant Library</a></li>
+          <li><a href="#">Sustainability</a></li>
+        </ul>
+        <ul>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Gift Cards</a></li>
+          <li><a href="#">Volunteer</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2025 Qleaf Green Corner — Growing a greener tomorrow, one leaf at a time. 🌿
+    </div>
+  </div>
+</footer>
+
+<!-- Simple form handling (simulate submission, frontend validation) -->
+<script>
+  (function() {
+    const form = document.getElementById('contactForm');
+    const successDiv = document.getElementById('formSuccessMessage');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      // Basic validation
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+
+      if (!name || !email || !message) {
+        alert('Please fill in all required fields (*).');
+        return;
+      }
+      if (!email.includes('@') || !email.includes('.')) {
+        alert('Please enter a valid email address.');
+        return;
+      }
+
+      // Display success message
+      successDiv.style.display = 'block';
+      // Reset form fields
+      form.reset();
+      // Optional: scroll to success message
+      successDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+      // Hide success message after 6 seconds
+      setTimeout(function() {
+        successDiv.style.display = 'none';
+      }, 6000);
+    });
+  })();
+</script>
+</body>
+</html>

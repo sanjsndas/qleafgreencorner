@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qleaf Green Corner | Terms of Service</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fafef5;
+      color: #1a3b2f;
+      line-height: 1.5;
+    }
+
+    h1, h2, h3, h4, .logo, .nav-links a {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    /* Header */
+    header {
+      background: #ffffffdd;
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+      border-bottom: 1px solid #cde2cd;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 0;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: 600;
+      color: #1f543e;
+      letter-spacing: -0.3px;
+    }
+    .logo span {
+      color: #6b8c5c;
+      font-style: italic;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #1f3b30;
+      font-weight: 500;
+      transition: 0.2s;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: #4c7a3a;
+      border-bottom: 2px solid #6a9c4b;
+    }
+
+    /* Page Title */
+    .page-header {
+      background: linear-gradient(120deg, #e0f0d8 0%, #c8e0bc 100%);
+      padding: 60px 0 48px;
+      text-align: center;
+      border-radius: 0 0 40px 40px;
+      margin-bottom: 48px;
+    }
+    .page-header h1 {
+      font-size: 48px;
+      color: #1a4d38;
+      margin-bottom: 16px;
+    }
+    .page-header p {
+      font-size: 18px;
+      color: #2a5a42;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    /* Legal content */
+    .legal-content {
+      background: white;
+      border-radius: 40px;
+      padding: 48px 56px;
+      margin: 0 0 64px 0;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.04);
+      border: 1px solid #e2efdd;
+    }
+    .legal-content h2 {
+      font-size: 28px;
+      margin: 32px 0 16px 0;
+      color: #1f543e;
+      font-weight: 600;
+    }
+    .legal-content h2:first-of-type {
+      margin-top: 0;
+    }
+    .legal-content h3 {
+      font-size: 22px;
+      margin: 24px 0 12px 0;
+      color: #2c6e46;
+    }
+    .legal-content p {
+      margin-bottom: 16px;
+      font-size: 16px;
+      color: #2c4437;
+    }
+    .legal-content ul, .legal-content ol {
+      margin: 16px 0 16px 28px;
+      color: #2c4437;
+    }
+    .legal-content li {
+      margin-bottom: 8px;
+    }
+    .legal-content a {
+      color: #3f7849;
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px dotted #bdd8ae;
+    }
+    .legal-content a:hover {
+      color: #1f5530;
+      border-bottom: 1px solid #3f7849;
+    }
+    .highlight-box {
+      background: #f2f9ef;
+      border-left: 5px solid #5b8c50;
+      padding: 20px 28px;
+      border-radius: 24px;
+      margin: 28px 0;
+    }
+    .last-updated {
+      font-size: 14px;
+      color: #6f8f73;
+      border-top: 1px solid #deecda;
+      margin-top: 40px;
+      padding-top: 24px;
+      text-align: right;
+      font-style: italic;
+    }
+
+    /* Footer */
+    footer {
+      background: #1d3528;
+      color: #d9e6cf;
+      padding: 56px 0 32px;
+      margin-top: 40px;
+    }
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 48px;
+      margin-bottom: 48px;
+    }
+    .footer-info h3 {
+      font-size: 26px;
+      margin-bottom: 12px;
+      color: #f3ffe6;
+    }
+    .footer-info p {
+      margin: 8px 0;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .footer-links {
+      display: flex;
+      gap: 60px;
+      flex-wrap: wrap;
+    }
+    .footer-links ul {
+      list-style: none;
+    }
+    .footer-links li {
+      margin-bottom: 10px;
+    }
+    .footer-links a {
+      color: #cbe5be;
+      text-decoration: none;
+    }
+    .copyright {
+      text-align: center;
+      padding-top: 32px;
+      border-top: 1px solid #385e48;
+      font-size: 14px;
+    }
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        gap: 16px;
+      }
+      .legal-content {
+        padding: 28px 24px;
+      }
+      .page-header h1 {
+        font-size: 36px;
+      }
+      .container {
+        padding: 0 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="navbar">
+      <div class="logo">Qleaf <span>Green Corner</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="terms.html" class="active">Terms Of Privacy</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="cookies.html">Cookies Policy</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="page-header">
+    <div class="container">
+      <h1>Terms of Service</h1>
+      <p>Your guide to using Qleaf Green Corner's website, services, and community with respect, responsibility, and love for the earth 🌱</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="legal-content">
+      <h2>1. Introduction & Acceptance</h2>
+      <p>Welcome to Qleaf Green Corner ("we," "our," or "us"). By accessing or using our website (<a href="#">www.qleafgreencorner.com</a>), purchasing products, subscribing to workshops, or engaging with our community forums, you agree to comply with and be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, please refrain from using our services. We reserve the right to update or modify these Terms at any time without prior notice. Continued use of the website after changes constitutes acceptance of the revised Terms.</p>
+      
+      <div class="highlight-box">
+        <i class="fas fa-leaf" style="margin-right: 12px; color:#487a38;"></i> <strong>Our Green Promise:</strong> At Qleaf Green Corner, we are committed to ethical gardening, sustainable practices, and building a respectful community. These Terms reflect our dedication to transparency and mutual care.
+      </div>
+
+      <h2>2. Use of Our Website & Content</h2>
+      <p>All content provided on this website — including articles, planting guides, images, graphics, logos, and educational materials — is owned by Qleaf Green Corner or licensed to us. You may view, download, and print content for personal, non-commercial use only, provided you do not modify or remove any copyright or attribution notices. Any unauthorized reproduction, distribution, or commercial exploitation is strictly prohibited.</p>
+      <p>You agree to use the website lawfully and in a manner that does not infringe the rights of, restrict, or inhibit anyone else's use of the site. Prohibited actions include but are not limited to:</p>
+      <ul>
+        <li>Transmitting harmful code, viruses, or malware.</li>
+        <li>Attempting to gain unauthorized access to our systems.</li>
+        <li>Harassing other users or posting offensive content in community sections.</li>
+        <li>Misrepresenting your affiliation with Qleaf Green Corner.</li>
+      </ul>
+
+      <h2>3. Products, Workshops & Digital Goods</h2>
+      <p>We offer a curated selection of seeds, gardening tools, organic soil amendments, and digital downloads (e-books, planting calendars). By placing an order, you confirm that all information provided is accurate and complete. Product availability is subject to change; in the event of stock unavailability, we will notify you and issue a full refund or suggest an alternative. Workshop registrations are non-transferable unless otherwise stated. Cancellation policy: full refund if canceled at least 7 days before the event; 50% refund if canceled within 3–6 days; no refund within 48 hours (credit may be offered for future workshops).</p>
+      <p>Digital products are delivered instantly upon purchase; due to their nature, they are non-refundable unless the file is defective. For defective digital products, contact us within 14 days for replacement.</p>
+
+      <h2>4. User Accounts & Community Guidelines</h2>
+      <p>Some features (forum discussions, event booking, loyalty program) may require account creation. You are responsible for safeguarding your login credentials and for all activities under your account. Notify us immediately of any unauthorized use. Our community spaces are designed for gardeners of all levels — we encourage kindness, constructive sharing, and respect for diverse perspectives. We reserve the right to remove content or terminate accounts that violate these guidelines, including spam, hate speech, or false advertising of unverified gardening practices.</p>
+
+      <h2>5. Intellectual Property Rights</h2>
+      <p>The Qleaf Green Corner name, logo, tagline ("Your Gardening Companion"), and all related trademarks are our exclusive property. Any unauthorized use, including in meta tags or advertising, is prohibited. If you submit user-generated content (e.g., garden photos, testimonials), you grant us a non-exclusive, royalty-free, perpetual license to use, display, and promote such content across our platforms with attribution. You retain ownership but allow us to celebrate your green achievements!</p>
+
+      <h2>6. Gardening Advice & Disclaimer</h2>
+      <p>We provide educational content, expert tips, and general horticultural information for inspiration. However, gardening outcomes depend on many factors including climate, soil conditions, and individual care. Qleaf Green Corner does not guarantee specific results (e.g., plant yield, pest control success). Our recommendations are based on research and experience but should not replace professional agricultural consultation for large-scale farming or severe plant disease issues. Always test soil amendments on a small area before broad application. Use tools and products according to manufacturer instructions.</p>
+      <p><strong>Limitation of Liability:</strong> To the fullest extent permitted by law, Qleaf Green Corner shall not be liable for any indirect, incidental, or consequential damages arising from your use of our products, website, or advice. Our total liability shall not exceed the amount you paid for the specific product or service in question.</p>
+
+      <h2>7. Privacy & Data Protection</h2>
+      <p>Your privacy is essential to us. Our <a href="privacy.html">Privacy Policy</a> and <a href="cookies.html">Cookies Policy</a> explain how we collect, use, and protect your personal data. By using our site, you consent to such processing and warrant that all data provided is accurate. We implement industry-standard security measures but cannot guarantee absolute security over the internet.</p>
+
+      <h2>8. Third-Party Links & Services</h2>
+      <p>Our website may contain links to external sites, such as seed suppliers, gardening tool manufacturers, or educational partners. We do not endorse or assume responsibility for the content, privacy practices, or terms of third-party websites. Access them at your own risk.</p>
+
+      <h2>9. Shipping, Returns & Refunds (Physical Goods)</h2>
+      <p>We ship seeds and gardening accessories within 2–4 business days. For live plants (seasonal), we carefully package and ship only during optimal weather windows. Returns for unopened, unused physical items are accepted within 14 days of delivery, with buyer responsible for return shipping. Seeds are non-returnable due to their perishable nature, but we guarantee viability — if germination rates fall below our stated standard, contact us for replacement or store credit. Damaged items must be reported within 48 hours of delivery with photo evidence.</p>
+
+      <h2>10. Indemnification</h2>
+      <p>You agree to indemnify, defend, and hold harmless Qleaf Green Corner, its employees, affiliates, and partners from any claims, damages, or expenses (including legal fees) arising from your violation of these Terms, misuse of our products, or infringement of any third-party rights.</p>
+
+      <h2>11. Termination</h2>
+      <p>We may suspend or terminate your access to the website or services at our sole discretion, without notice, for conduct that violates these Terms or harms our community. Upon termination, you must cease all use of our content and delete any downloaded materials.</p>
+
+      <h2>12. Governing Law & Dispute Resolution</h2>
+      <p>These Terms shall be governed by the laws of the State of Texas, without regard to conflict of law principles. Any dispute arising from these Terms or your use of our services shall first be attempted to be resolved through good-faith negotiation. If unresolved, disputes will be submitted to binding arbitration in Austin, TX, in accordance with the American Arbitration Association rules. You agree to waive any right to participate in a class-action lawsuit.</p>
+
+      <div class="highlight-box">
+        <i class="fas fa-seedling" style="margin-right: 12px; color:#487a38;"></i> <strong>Growing Together:</strong> We believe in fairness, transparency, and the joy of gardening. If you have any questions regarding these Terms, reach out to our support team — we’re happy to help you cultivate a better experience.
+      </div>
+
+      <h2>13. Contact Information</h2>
+      <p>For questions, concerns, or formal notices related to these Terms, please contact us at:</p>
+      <p><strong>Qleaf Green Corner</strong><br>
+      1420 Greenway Blvd, Suite 3, Austin, TX 78704<br>
+      Email: legal@qleafgreencorner.com<br>
+      Phone: +1 (512) 555-8823</p>
+
+      <div class="last-updated">
+        <i class="far fa-calendar-alt"></i> Last Updated: March 30, 2026 | Version 2.3
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-info">
+        <h3>Qleaf Green Corner</h3>
+        <p><i class="fas fa-map-marker-alt"></i> 1420 Greenway Blvd, Suite 3, Austin, TX 78704</p>
+        <p><i class="fas fa-phone-alt"></i> +1 (512) 555-8823</p>
+        <p><i class="fas fa-envelope"></i> hello@qleafgreencorner.com</p>
+        <p><i class="fas fa-clock"></i> Mon–Sat: 9am – 6pm | Sun: 10am – 4pm</p>
+      </div>
+      <div class="footer-links">
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Workshops</a></li>
+          <li><a href="#">Plant Library</a></li>
+          <li><a href="#">Sustainability</a></li>
+        </ul>
+        <ul>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Gift Cards</a></li>
+          <li><a href="#">Volunteer</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2025 Qleaf Green Corner — Growing a greener tomorrow, one leaf at a time. 🌿
+    </div>
+  </div>
+</footer>
+</body>
+</html>

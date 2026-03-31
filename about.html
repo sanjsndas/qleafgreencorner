@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Qleaf Green Corner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fafef5;
+      color: #1a3b2f;
+      line-height: 1.5;
+    }
+
+    h1, h2, h3, h4, .logo, .nav-links a {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    /* Header */
+    header {
+      background: #ffffffdd;
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+      border-bottom: 1px solid #cde2cd;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 0;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: 600;
+      color: #1f543e;
+      letter-spacing: -0.3px;
+    }
+    .logo span {
+      color: #6b8c5c;
+      font-style: italic;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #1f3b30;
+      font-weight: 500;
+      transition: 0.2s;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: #4c7a3a;
+      border-bottom: 2px solid #6a9c4b;
+    }
+
+    /* Buttons & common */
+    .btn {
+      background: #2b6e3c;
+      color: white;
+      padding: 12px 32px;
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: 600;
+      display: inline-block;
+      transition: 0.2s;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-outline {
+      background: transparent;
+      border: 2px solid #2b6e3c;
+      color: #2b6e3c;
+    }
+    .btn-outline:hover {
+      background: #2b6e3c;
+      color: white;
+    }
+    .btn:hover {
+      background: #1f5530;
+      transform: translateY(-2px);
+    }
+
+    /* Hero about section */
+    .about-hero {
+      background: linear-gradient(115deg, #e2f0db 0%, #cbe2c1 100%);
+      padding: 70px 0;
+    }
+    .about-hero-grid {
+      display: flex;
+      align-items: center;
+      gap: 48px;
+      flex-wrap: wrap;
+    }
+    .about-text {
+      flex: 1.2;
+    }
+    .about-text h1 {
+      font-size: 52px;
+      line-height: 1.2;
+      margin-bottom: 24px;
+      color: #1a4d38;
+    }
+    .about-text p {
+      font-size: 18px;
+      margin-bottom: 24px;
+      color: #2a523f;
+    }
+    .about-img {
+      flex: 0.9;
+      border-radius: 32px;
+      overflow: hidden;
+      box-shadow: 0 20px 30px -8px rgba(0,0,0,0.1);
+    }
+    .about-img img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* mission & values cards */
+    .mission-section {
+      padding: 80px 0 60px;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 38px;
+      margin-bottom: 16px;
+      color: #1a4d2e;
+    }
+    .section-sub {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 56px;
+      color: #4d6a53;
+    }
+    .values-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 32px;
+      justify-content: center;
+    }
+    .value-card {
+      background: white;
+      border-radius: 28px;
+      padding: 32px 28px;
+      flex: 1 1 260px;
+      text-align: center;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.04);
+      transition: 0.25s ease;
+      border: 1px solid #deecdf;
+    }
+    .value-card i {
+      font-size: 48px;
+      color: #3f7849;
+      margin-bottom: 20px;
+    }
+    .value-card h3 {
+      font-size: 24px;
+      margin-bottom: 16px;
+    }
+    .value-card p {
+      color: #446b51;
+    }
+    .value-card:hover {
+      transform: translateY(-6px);
+    }
+
+    /* story & timeline */
+    .story-block {
+      background: #f1f8ef;
+      border-radius: 56px;
+      padding: 56px 48px;
+      margin: 40px 0;
+    }
+    .story-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 48px;
+      align-items: center;
+    }
+    .story-text {
+      flex: 1.4;
+    }
+    .story-text h2 {
+      font-size: 34px;
+      margin-bottom: 24px;
+    }
+    .story-text p {
+      margin-bottom: 18px;
+      font-size: 17px;
+    }
+    .story-img {
+      flex: 1;
+      border-radius: 32px;
+      overflow: hidden;
+      box-shadow: 0 12px 24px rgba(0,0,0,0.05);
+    }
+    .story-img img {
+      width: 100%;
+      display: block;
+    }
+
+    /* team section */
+    .team-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      justify-content: center;
+      margin-top: 32px;
+    }
+    .team-card {
+      background: white;
+      border-radius: 32px;
+      width: 260px;
+      text-align: center;
+      padding: 28px 20px 28px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+      transition: 0.2s;
+    }
+    .team-card img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 18px;
+      border: 4px solid #cbe2c1;
+    }
+    .team-card h3 {
+      font-size: 22px;
+      margin-bottom: 6px;
+    }
+    .team-card p.role {
+      color: #6a8e6b;
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+    .team-card p.bio {
+      font-size: 14px;
+      color: #446b51;
+    }
+
+    /* stats section */
+    .stats-section {
+      background: #1d3528;
+      color: #f3ffe6;
+      border-radius: 48px;
+      padding: 56px 32px;
+      margin: 60px 0;
+    }
+    .stats-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      text-align: center;
+      gap: 32px;
+    }
+    .stat-item {
+      flex: 1;
+    }
+    .stat-number {
+      font-size: 48px;
+      font-weight: 700;
+      font-family: 'Playfair Display', serif;
+      color: #c1e0ad;
+    }
+    .stat-label {
+      font-size: 18px;
+      margin-top: 8px;
+    }
+
+    /* footer */
+    footer {
+      background: #1d3528;
+      color: #d9e6cf;
+      padding: 56px 0 32px;
+      margin-top: 40px;
+    }
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 48px;
+      margin-bottom: 48px;
+    }
+    .footer-info h3 {
+      font-size: 26px;
+      margin-bottom: 12px;
+      color: #f3ffe6;
+    }
+    .footer-info p {
+      margin: 8px 0;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .footer-links {
+      display: flex;
+      gap: 60px;
+      flex-wrap: wrap;
+    }
+    .footer-links ul {
+      list-style: none;
+    }
+    .footer-links li {
+      margin-bottom: 10px;
+    }
+    .footer-links a {
+      color: #cbe5be;
+      text-decoration: none;
+    }
+    .copyright {
+      text-align: center;
+      padding-top: 32px;
+      border-top: 1px solid #385e48;
+      font-size: 14px;
+    }
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        gap: 16px;
+      }
+      .about-text h1 {
+        font-size: 36px;
+      }
+      .container {
+        padding: 0 20px;
+      }
+      .story-grid {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="navbar">
+      <div class="logo">Qleaf <span>Green Corner</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="terms.html">Terms Of Privacy</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="cookies.html">Cookies Policy</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- About Hero -->
+  <div class="about-hero">
+    <div class="container about-hero-grid">
+      <div class="about-text">
+        <h1>Rooted in nature,<br> driven by purpose 🌱</h1>
+        <p>Qleaf Green Corner began as a tiny urban garden journal and blossomed into a thriving community of plant lovers, organic farmers, and climate advocates. We believe that reconnecting with the earth heals both people and the planet.</p>
+        <a href="#story" class="btn">Discover our story →</a>
+      </div>
+      <div class="about-img">
+        <img src="https://images.pexels.com/photos/6646191/pexels-photo-6646191.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Founders gardening together">
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- mission & values -->
+    <section class="mission-section">
+      <h2 class="section-title">Our mission & values</h2>
+      <p class="section-sub">Cultivating a world where every person can grow their own food, nurture biodiversity, and find joy in the soil.</p>
+      <div class="values-grid">
+        <div class="value-card">
+          <i class="fas fa-seedling"></i>
+          <h3>Regenerative future</h3>
+          <p>We restore ecosystems through carbon-conscious gardening, composting, and permaculture design — one garden at a time.</p>
+        </div>
+        <div class="value-card">
+          <i class="fas fa-hand-holding-heart"></i>
+          <h3>Community first</h3>
+          <p>From seed swaps to free workshops, we empower urban growers, schools, and community gardens with resources and knowledge.</p>
+        </div>
+        <div class="value-card">
+          <i class="fas fa-leaf"></i>
+          <h3>Organic integrity</h3>
+          <p>No synthetic shortcuts — only natural pest management, heirloom seeds, and soil food web principles.</p>
+        </div>
+        <div class="value-card">
+          <i class="fas fa-chalkboard-teacher"></i>
+          <h3>Education for all</h3>
+          <p>We demystify gardening through accessible guides, online courses, and in-person mentorships for all ages.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- deep story section -->
+    <div id="story" class="story-block">
+      <div class="story-grid">
+        <div class="story-text">
+          <h2>🌿 From a balcony to a movement</h2>
+          <p>In 2018, founder Elena Marchetti started documenting her experiments with container gardening on a small apartment balcony. What began as a personal blog quickly resonated with thousands who longed for greener lives. By 2020, Qleaf Green Corner opened its first physical garden hub — offering workshops, heirloom seeds, and a safe space for novice gardeners.</p>
+          <p>Today, we’ve grown into a collective of horticulturists, landscape designers, and soil scientists dedicated to making regenerative gardening mainstream. We’ve helped establish over 120 school gardens, donated 15,000+ native plants, and built a digital library of 500+ free gardening tutorials. Our approach blends ancient agricultural wisdom with modern ecological science.</p>
+          <p><strong>We’re not just a garden center — we’re a growing community that believes in the radical power of planting.</strong></p>
+        </div>
+        <div class="story-img">
+          <img src="https://images.pexels.com/photos/5683038/pexels-photo-5683038.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Community gardening workshop">
+        </div>
+      </div>
+    </div>
+
+    <!-- stats section: credibility -->
+    <div class="stats-section">
+      <div class="stats-container">
+        <div class="stat-item">
+          <div class="stat-number">12k+</div>
+          <div class="stat-label">Happy Gardeners</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">340+</div>
+          <div class="stat-label">Workshops Held</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">85</div>
+          <div class="stat-label">Partner Schools & Farms</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">8.2k</div>
+          <div class="stat-label">Trees Planted Together</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Meet the team -->
+    <section>
+      <h2 class="section-title">The hearts behind the leaves</h2>
+      <p class="section-sub">A passionate team of gardeners, educators, and forever-learners.</p>
+      <div class="team-grid">
+        <div class="team-card">
+          <img src="https://images.pexels.com/photos/5322202/pexels-photo-5322202.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Elena Marchetti">
+          <h3>Elena Marchetti</h3>
+          <p class="role">Founder & Head of Horticulture</p>
+          <p class="bio">Permaculture designer with 15 years of experience. Elena leads our regenerative programs and seed library.</p>
+        </div>
+        <div class="team-card">
+          <img src="https://images.pexels.com/photos/5322208/pexels-photo-5322208.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Marcus Chen">
+          <h3>Marcus Chen</h3>
+          <p class="role">Soil & Compost Specialist</p>
+          <p class="bio">Soil food web expert, compost wizard, and advocate for urban soil restoration projects.</p>
+        </div>
+        <div class="team-card">
+          <img src="https://images.pexels.com/photos/5322212/pexels-photo-5322212.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Priya Kapoor">
+          <h3>Priya Kapoor</h3>
+          <p class="role">Community Engagement Director</p>
+          <p class="bio">Connects schools and neighborhoods through gardening clubs, workshops, and pollinator initiatives.</p>
+        </div>
+        <div class="team-card">
+          <img src="https://images.pexels.com/photos/6102930/pexels-photo-6102930.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Jorge Flores">
+          <h3>Jorge Flores</h3>
+          <p class="role">Waterwise Design Lead</p>
+          <p class="bio">Specializes in drought-tolerant landscapes, rainwater harvesting, and edible food forests.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- extended impact / rich content: our environmental commitment (extra unique text) -->
+    <section style="background: #fff7e8; border-radius: 48px; padding: 52px 36px; margin: 48px 0;">
+      <h2 style="font-size: 32px; margin-bottom: 20px;">🌎 Our green pledge: Beyond organic</h2>
+      <p style="margin-bottom: 20px;">Sustainability is not a marketing term for us — it’s woven into every decision. Qleaf Green Corner operates with a triple-bottom-line philosophy: People, Planet, and Plants. Our nursery uses 100% peat-free potting mixes, recycles all plastic containers, and runs on solar energy. We’ve partnered with local conservation groups to rewild urban spaces and establish pollinator corridors that support declining bee and butterfly populations.</p>
+      <p style="margin-bottom: 20px;">Every purchase from our online shop helps fund free gardening classes in under-resourced neighborhoods. Our "Seeds for All" program distributes thousands of vegetable seed packets to families experiencing food insecurity. Additionally, we’ve launched an urban composting initiative that has diverted over 30 tons of food waste from landfills since 2022, turning it into nutrient-rich compost for community gardens.</p>
+      <p><strong>We invite you to join us — whether you have a windowsill herb garden or acres of farmland, your journey with us will deepen your connection to the living world.</strong></p>
+      <div style="margin-top: 32px;">
+        <a href="#" class="btn">Support our mission →</a>
+        <a href="#" class="btn btn-outline" style="margin-left: 16px;">Volunteer with us</a>
+      </div>
+    </section>
+
+    <!-- additional testimonials / community voice -->
+    <div style="background: #eef4ea; border-radius: 48px; padding: 48px 36px; margin-bottom: 60px;">
+      <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+        <i class="fas fa-quote-left" style="font-size: 48px; color: #5f8b5c; opacity: 0.6;"></i>
+        <p style="font-size: 22px; font-style: italic; margin: 24px 0;">"Qleaf Green Corner transformed my barren backyard into a thriving food forest. Their workshops gave me the confidence to grow my own vegetables and even start a small native plant nursery. This community is everything."</p>
+        <p style="font-weight: 600;">— Sandra M., Austin, TX</p>
+        <div style="margin-top: 32px; display: flex; justify-content: center; gap: 12px; color: #5f8b5c;">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-info">
+        <h3>Qleaf Green Corner</h3>
+        <p><i class="fas fa-map-marker-alt"></i> 1420 Greenway Blvd, Suite 3, Austin, TX 78704</p>
+        <p><i class="fas fa-phone-alt"></i> +1 (512) 555-8823</p>
+        <p><i class="fas fa-envelope"></i> hello@qleafgreencorner.com</p>
+        <p><i class="fas fa-clock"></i> Mon–Sat: 9am – 6pm | Sun: 10am – 4pm</p>
+      </div>
+      <div class="footer-links">
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Workshops</a></li>
+          <li><a href="#">Plant Library</a></li>
+          <li><a href="#">Sustainability</a></li>
+        </ul>
+        <ul>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Gift Cards</a></li>
+          <li><a href="#">Volunteer</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2025 Qleaf Green Corner — Growing a greener tomorrow, one leaf at a time. 🌿
+    </div>
+  </div>
+</footer>
+</body>
+</html>

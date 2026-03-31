@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qleaf Green Corner | Your Gardening Companion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fafef5;
+      color: #1a3b2f;
+      line-height: 1.5;
+    }
+
+    h1, h2, h3, h4, .logo, .nav-links a {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    /* Header */
+    header {
+      background: #ffffffdd;
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+      border-bottom: 1px solid #cde2cd;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 0;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: 600;
+      color: #1f543e;
+      letter-spacing: -0.3px;
+    }
+    .logo span {
+      color: #6b8c5c;
+      font-style: italic;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #1f3b30;
+      font-weight: 500;
+      transition: 0.2s;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: #4c7a3a;
+      border-bottom: 2px solid #6a9c4b;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(120deg, #e9f5e1 0%, #d1e6c4 100%);
+      padding: 80px 0;
+      border-radius: 0 0 40px 40px;
+    }
+    .hero-grid {
+      display: flex;
+      align-items: center;
+      gap: 48px;
+      flex-wrap: wrap;
+    }
+    .hero-text {
+      flex: 1;
+    }
+    .hero-text h1 {
+      font-size: 52px;
+      line-height: 1.2;
+      margin-bottom: 24px;
+      color: #1a4d38;
+    }
+    .hero-text p {
+      font-size: 18px;
+      margin-bottom: 32px;
+      color: #2a523f;
+    }
+    .btn {
+      background: #2b6e3c;
+      color: white;
+      padding: 12px 32px;
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: 600;
+      display: inline-block;
+      transition: 0.2s;
+      border: none;
+      cursor: pointer;
+    }
+    .btn:hover {
+      background: #1f5530;
+      transform: translateY(-2px);
+    }
+    .hero-img {
+      flex: 1;
+      border-radius: 32px;
+      overflow: hidden;
+      box-shadow: 0 20px 30px -10px rgba(0,0,0,0.1);
+    }
+    .hero-img img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Section */
+    section {
+      padding: 80px 0;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 38px;
+      margin-bottom: 16px;
+      color: #1a4d2e;
+    }
+    .section-sub {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 56px;
+      color: #4d6a53;
+    }
+
+    /* Cards Grid */
+    .card-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 32px;
+      justify-content: center;
+    }
+    .card {
+      background: white;
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.05);
+      flex: 1 1 280px;
+      transition: 0.25s ease;
+      border: 1px solid #ddebe0;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 32px rgba(50,80,30,0.12);
+    }
+    .card-img {
+      height: 200px;
+      overflow: hidden;
+    }
+    .card-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: 0.3s;
+    }
+    .card:hover .card-img img {
+      transform: scale(1.03);
+    }
+    .card-content {
+      padding: 24px;
+    }
+    .card-content h3 {
+      font-size: 22px;
+      margin-bottom: 12px;
+    }
+    .card-content p {
+      color: #446b51;
+    }
+
+    /* Blog / long content preview */
+    .blog-highlight {
+      background: #f1f8ef;
+      border-radius: 48px;
+      padding: 56px 40px;
+      margin-top: 40px;
+    }
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 40px;
+    }
+    .blog-post h3 {
+      font-size: 24px;
+      margin-bottom: 16px;
+    }
+    .blog-post p {
+      margin-bottom: 16px;
+    }
+    .read-more {
+      color: #3f7849;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    /* Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
+      margin-top: 32px;
+    }
+    .gallery-item {
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      transition: 0.3s;
+    }
+    .gallery-item img:hover {
+      transform: scale(1.02);
+    }
+
+    /* Footer */
+    footer {
+      background: #1d3528;
+      color: #d9e6cf;
+      padding: 56px 0 32px;
+      margin-top: 40px;
+    }
+    .footer-content {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 48px;
+      margin-bottom: 48px;
+    }
+    .footer-info h3 {
+      font-size: 26px;
+      margin-bottom: 12px;
+      color: #f3ffe6;
+    }
+    .footer-info p {
+      margin: 8px 0;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .footer-links {
+      display: flex;
+      gap: 60px;
+      flex-wrap: wrap;
+    }
+    .footer-links ul {
+      list-style: none;
+    }
+    .footer-links li {
+      margin-bottom: 10px;
+    }
+    .footer-links a {
+      color: #cbe5be;
+      text-decoration: none;
+    }
+    .copyright {
+      text-align: center;
+      padding-top: 32px;
+      border-top: 1px solid #385e48;
+      font-size: 14px;
+    }
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        gap: 16px;
+      }
+      .hero-text h1 {
+        font-size: 36px;
+      }
+      .container {
+        padding: 0 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="navbar">
+      <div class="logo">Qleaf <span>Green Corner</span></div>
+      <ul class="nav-links">
+         <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="terms.html">Terms Of Privacy</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+					<li><a href="cookies.html">Cookies Policy</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <div class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1>Grow Greener,<br> Live Better 🌿</h1>
+        <p>Welcome to Qleaf Green Corner – your sanctuary for sustainable gardening, organic tips, and lush inspiration. From balcony pots to backyard farms, we nurture your green journey.</p>
+        <a href="#" class="btn">Start Growing →</a>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.pexels.com/photos/4503269/pexels-photo-4503269.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Gardening hero image">
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- Features / services -->
+    <section>
+      <h2 class="section-title">Our Green Services</h2>
+      <p class="section-sub">Expert advice, premium seeds, and eco-friendly care for every gardener.</p>
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-img"><img src="https://images.pexels.com/photos/5728970/pexels-photo-5728970.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Soil testing"></div>
+          <div class="card-content"><h3>Soil & Compost</h3><p>Organic soil blends, composting workshops, and pH balancing.</p></div>
+        </div>
+        <div class="card">
+          <div class="card-img"><img src="https://images.pexels.com/photos/6945588/pexels-photo-6945588.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Seed library"></div>
+          <div class="card-content"><h3>Seed Library</h3><p>Heirloom & native seeds. Swap, share, and grow biodiversity.</p></div>
+        </div>
+        <div class="card">
+          <div class="card-img"><img src="https://images.pexels.com/photos/1301856/pexels-photo-1301856.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Waterwise"></div>
+          <div class="card-content"><h3>Smart Irrigation</h3><p>Drip systems, rain barrels, drought-tolerant designs.</p></div>
+        </div>
+        <div class="card">
+          <div class="card-img"><img src="https://images.pexels.com/photos/2087753/pexels-photo-2087753.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Pest control"></div>
+          <div class="card-content"><h3>Natural Pest Control</h3><p>Companion planting & organic remedies for a thriving garden.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gardening Articles (unique content start) -->
+    <section>
+      <h2 class="section-title">🌱 The Complete Gardening Companion</h2>
+      <p class="section-sub">In-depth guides for beginners & experts — from soil secrets to harvest happiness.</p>
+      <div class="blog-highlight">
+        <div class="blog-grid">
+          <div class="blog-post">
+            <h3>1. Building Living Soil: The Foundation of a Thriving Garden</h3>
+            <p>Soil isn’t dirt — it’s a living ecosystem. In this 2000+ word guide, we explore no-dig gardening, mycorrhizal fungi, compost tea recipes, and how to restore depleted land. Healthy soil means nutrient-dense vegetables, vibrant flowers, and resilient plants. We share step-by-step methods to test your soil texture, add organic amendments like biochar and worm castings, and maintain soil food web balance. Whether you have clay, sand, or silt, learn to transform it into rich loam that holds water and breathes life.</p>
+            <a href="#" class="read-more">Read full guide →</a>
+          </div>
+          <div class="blog-post">
+            <h3>2. Seasonal Planting Calendar: What to Sow Month by Month</h3>
+            <p>Timing is everything. Our detailed month-by-month sowing calendar covers temperate, tropical, and arid zones. From starting onions indoors in January to succession planting beans in July, we break down frost dates, crop rotation, and companion flowers. Learn about cool-season heroes (kale, peas, lettuce) and warm-season stars (tomatoes, peppers, squash). With 50+ crop profiles, you'll never miss the optimal planting window. Maximize your yield with interplanting and polytunnel tricks.</p>
+            <a href="#" class="read-more">Read full guide →</a>
+          </div>
+          <div class="blog-post">
+            <h3>3. Water-Wise Gardening: Conserve Every Drop</h3>
+            <p>As climate patterns shift, drought resilience becomes essential. Discover rainwater harvesting systems, ollas (ancient clay pot irrigation), mulching strategies, and xeriscaping principles. We showcase 30 drought-tolerant perennials and explain how to group plants by water needs (hydrozoning). Plus, a DIY guide to installing a simple drip irrigation timer that cuts water usage by 60% while keeping plants happier. Sustainable landscaping doesn't mean sacrificing beauty — it means working with nature.</p>
+            <a href="#" class="read-more">Read full guide →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Massive unique content block: detailed gardening encyclopedia style (condensed but high-wordcount core) -->
+    <section>
+      <div style="background: #ffffff; border-radius: 48px; padding: 48px 36px; box-shadow: 0 8px 24px rgba(0,0,0,0.03);">
+        <h2 style="font-size: 34px; margin-bottom: 24px;">🌻 The Ultimate Green Encyclopedia: 50+ Essential Gardening Topics</h2>
+        <p style="margin-bottom: 24px; font-size: 18px;">Below you'll find a rich compilation of in-depth gardening wisdom — covering organic techniques, permaculture design, urban farming, pollinator conservation, pruning mastery, and much more. Each section is packed with actionable insights gathered from decades of horticultural experience. This is your living library to return to season after season.</p>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px,1fr)); gap: 24px; margin-top: 36px;">
+          <div><strong>🌿 Permaculture Ethics:</strong> Earth care, people care, fair share — designing gardens that mimic forest ecosystems. Build swales, food forests, and guilds.</div>
+          <div><strong>🍅 Tomato Masterclass:</strong> Determinate vs indeterminate, pruning suckers, blossom end rot solutions, heirloom varieties, fermentation seed saving.</div>
+          <div><strong>🐝 Pollinator Paradise:</strong> Native bee hotels, milkweed for monarchs, flowering hedgerows, and avoiding neonicotinoids.</div>
+          <div><strong>🧑‍🌾 No-Dig Revolution:</strong> Sheet mulching, cardboard layer, compost on top — suppress weeds and boost soil life without tilling.</div>
+          <div><strong>🌶️ Growing Spicy Peppers:</strong> From jalapeño to ghost pepper — optimal heat, overwintering, and soil nutrition for capsaicin development.</div>
+          <div><strong>🌺 Pruning 101:</strong> When to prune roses, fruit trees, and shrubs. Tools, angles, and healing cuts to prevent disease.</div>
+          <div><strong>💧 Composting Methods:</strong> Hot composting, vermicompost, bokashi, and how to achieve carbon-nitrogen balance. Troubleshooting odor and pests.</div>
+          <div><strong>🥬 Microgreens & Sprouts:</strong> Grow nutritious greens indoors in 10 days. Setup, seeds, and harvesting for maximum vitamins.</div>
+          <div><strong>🌽 Three Sisters Garden:</strong> Corn, beans, squash companion planting — Indigenous agricultural wisdom that enhances soil nitrogen and yields.</div>
+          <div><strong>🌸 Cut Flower Farming:</strong> Growing zinnias, dahlias, snapdragons for bouquets. Succession planting and conditioning flowers for longer vase life.</div>
+          <div><strong>🍂 Autumn Leaf Management:</strong> Turn leaves into leaf mold (a superb soil conditioner) and create overwintering habitat for beneficial insects.</div>
+          <div><strong>🌿 Herb Spiral:</strong> Build a microclimate tower for culinary and medicinal herbs — rosemary, thyme, basil, and calendula thrive together.</div>
+          <div><strong>🏙️ Container Gardening:</strong> Best vegetables for pots, self-watering systems, and lightweight potting mix recipes for balconies and rooftops.</div>
+          <div><strong>🍓 Berry Care:</strong> Strawberry runners, blueberry acidity, trellising raspberries, and netting strategies against birds.</div>
+          <div><strong>🌾 Cover Crops:</strong> Clover, rye, vetch — green manures that fix nitrogen, prevent erosion, and add organic matter.</div>
+          <div><strong>🍄 Mushroom Cultivation:</strong> Grow oyster or shiitake on logs or straw — low-tech methods to add fungi to your garden ecosystem.</div>
+        </div>
+        <p style="margin-top: 36px; font-style: italic;">⭐ Each topic expands into full-length chapters in our printed guides. Visit our garden center for workshops and personalized consultations. Together we grow!</p>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section>
+      <h2 class="section-title">Gardening Inspiration Gallery</h2>
+      <p class="section-sub">Beautiful green spaces from our community and botanical partners.</p>
+      <div class="gallery">
+        <div class="gallery-item"><img src="https://images.pexels.com/photos/2087753/pexels-photo-2087753.jpeg?auto=compress&cs=tinysrgb&w=600" alt="garden 1"></div>
+        <div class="gallery-item"><img src="https://images.pexels.com/photos/1607675/pexels-photo-1607675.jpeg?auto=compress&cs=tinysrgb&w=600" alt="garden 2"></div>
+        <div class="gallery-item"><img src="https://images.pexels.com/photos/1442480/pexels-photo-1442480.jpeg?auto=compress&cs=tinysrgb&w=600" alt="garden 3"></div>
+        <div class="gallery-item"><img src="https://images.pexels.com/photos/1105019/pexels-photo-1105019.jpeg?auto=compress&cs=tinysrgb&w=600" alt="garden 4"></div>
+      </div>
+    </section>
+
+    <!-- extra extensive content: sustainable practices & climate resilience -->
+    <section style="background: #eef6ea; border-radius: 56px; padding: 56px 32px;">
+      <div class="container" style="max-width: 100%;">
+        <h2 style="font-size: 32px; margin-bottom: 20px;">🌍 Sustainable Gardening for Climate Resilience</h2>
+        <p>With changing weather patterns, gardens must adapt. At Qleaf Green Corner we promote climate-smart practices: rain gardens to capture stormwater, selecting native plants that require 70% less irrigation, and planting windbreaks to protect microclimates. Our experts have compiled a 50-page digital handbook on carbon-sequestering gardens, urban heat island mitigation, and how home gardeners can participate in citizen science projects. By choosing regionally adapted cultivars and supporting soil biodiversity, each garden becomes a carbon sink and a haven for wildlife. We also offer carbon footprint assessments for your garden — from materials to water use — helping you offset and reduce impact. Join our monthly webinar series “Greening the Future” to connect with like-minded growers.</p>
+        <br>
+        <p>Through regenerative agriculture techniques, you can restore degraded land and harvest abundance. Learn about keyline design, silvopasture, and agroforestry principles scaled to backyard size. Our team provides one-on-one design consultations to transform any yard into a productive, resilient ecosystem. Whether it's edible landscaping or a pollinator corridor, we merge aesthetics with ecology. Visit our demonstration site to see rain gardens, food forests, and solar-powered irrigation in action.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-info">
+        <h3>Qleaf Green Corner</h3>
+        <p><i class="fas fa-map-marker-alt"></i> 1420 Greenway Blvd, Suite 3, Austin, TX 78704</p>
+        <p><i class="fas fa-phone-alt"></i> +1 (512) 555-8823</p>
+        <p><i class="fas fa-envelope"></i> hello@qleafgreencorner.com</p>
+        <p><i class="fas fa-clock"></i> Mon–Sat: 9am – 6pm | Sun: 10am – 4pm</p>
+      </div>
+      <div class="footer-links">
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Workshops</a></li>
+          <li><a href="#">Plant Library</a></li>
+          <li><a href="#">Sustainability</a></li>
+        </ul>
+        <ul>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Gift Cards</a></li>
+          <li><a href="#">Volunteer</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2025 Qleaf Green Corner — Growing a greener tomorrow, one leaf at a time. 🌿
+    </div>
+  </div>
+</footer>
+</body>
+</html>
